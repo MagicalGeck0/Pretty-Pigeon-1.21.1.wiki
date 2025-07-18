@@ -1,5 +1,5 @@
 # Golden Worms <img width="32" height="32" alt="golden_worm" src="https://github.com/user-attachments/assets/4fd15c26-b718-4fdc-97b6-ac458cf66d93" />
-Golden worms are gold-plated [cooked worms](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Cooked_Worms), they're really nutritive and gives haste when eaten.
+Golden worms are gold-plated [cooked worms](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Cooked-Worms), they're really nutritive and gives haste when eaten.
 ***
 ## Uses
 Can be used in a smithing table to make a Rad Star:
