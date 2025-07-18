@@ -7,45 +7,48 @@
 there's 4 variants that can spawn anywhere in the wild:
 * The Rock Dove
 
-![](https://cdn.modrinth.com/data/jScF7GcB/images/f0e366edc4aecceaa5e70e497ef390d0de944cd7.png)
+<img width="190" height="180" alt="rock" src="https://github.com/user-attachments/assets/ec0e5945-27e4-44ae-89f1-ccfec4cdcf2a" />
 
 * The Carneau
 
-![](https://cdn.modrinth.com/data/jScF7GcB/images/7ebeea4305ac8e538a4573dd09ba063a14d04dea.png)
+<img width="190" height="180" alt="carneau" src="https://github.com/user-attachments/assets/894af0bf-4b68-4f74-85d0-a69543c4f62e" />
 
 * The Australian Saddleback Tumbler
 
-![](https://cdn.modrinth.com/data/jScF7GcB/images/a64c31800dbde28852c713e48e4ce7bc58fd4c95.png)
+<img width="190" height="180" alt="saddleback" src="https://github.com/user-attachments/assets/0c637ab1-882d-43ce-9c86-1f0ce15992a2" />
 
 * The Pink-Necked Green Pigeon
 
-![](https://cdn.modrinth.com/data/jScF7GcB/images/c1e6d1371803216bf4791466c4dcc1ba9f3833d8.png)
+<img width="190" height="180" alt="vernans" src="https://github.com/user-attachments/assets/4382f105-0e6e-4ed7-b5a0-d14ac314b03a" />
 
 ## Mutated variants
 there's 6 mutated variants mutated by their respective essences, 3 of them comes in addition to other mods:
 ### Vanilla mutations:
 * The Warped
 
-![](https://cdn.modrinth.com/data/jScF7GcB/images/be74116d38ffa908b97e1688a601c3bc8166c073.png)
+<img width="190" height="180" alt="warped" src="https://github.com/user-attachments/assets/49ad4e35-b908-43d6-87d3-5892e15859f2" />
 
 * The Crimson
 
-![](https://cdn.modrinth.com/data/jScF7GcB/images/d09a86ea5347734c2a4425bd3680acdde1d6e3e8.png)
+<img width="190" height="180" alt="crimson" src="https://github.com/user-attachments/assets/c1ce1ec7-93e6-4b79-9908-7c0de342d582" />
 
 * The Ender
 
-![](https://cdn.modrinth.com/data/jScF7GcB/images/5cac3da11c94c42e87293be6bd7517f6e910db85.png)
+<img width="190" height="180" alt="ender" src="https://github.com/user-attachments/assets/93eacbaa-9fc2-4d83-97f3-2841d9a0897e" />
 
 ### Mod mutations:
 * The Aether (from the aether mod) (currently unimplemented)
 
-![]()
+<img width="190" height="180" alt="aether" src="https://github.com/user-attachments/assets/db5265cf-7092-41eb-977b-cabfbd22db8d" />
+
 
 * The Bumble (from the bumblezone mod)
 
-![]()
+<img width="190" height="180" alt="bumble" src="https://github.com/user-attachments/assets/06a53e37-7a66-4e18-a92e-1a341c51ad33" />
+
 
 * The Toad (from the ribbits mod)
 
-![]()
+<img width="190" height="180" alt="ribbit" src="https://github.com/user-attachments/assets/d2d028de-6805-4db4-a2d4-6b81a1db32bc" />
+
 
