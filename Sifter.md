@@ -1,6 +1,6 @@
-# Sifter
+# Sifter <img width="32" height="32" alt="sifter" src="https://github.com/user-attachments/assets/8e4fa159-0d46-424c-9c84-2568bfd36f46" />
 The sifter is the first tool you'll need to start your journey.
-<img width="32" height="32" alt="sifter" src="https://github.com/user-attachments/assets/8e4fa159-0d46-424c-9c84-2568bfd36f46" />
+
 ***
 ## Use
 the sifter, when used on a rooted dirt or a coarse dirt, will give you up to 10 worms.
