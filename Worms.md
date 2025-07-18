@@ -3,6 +3,6 @@ The worms are food items that can be obtained with the [Sifter](https://github.c
 
 ***
 ## Uses
-Can be cooked on a campfire to make [cooked worms](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Cooked_Worms).
+Can be cooked on a campfire to make [cooked worms](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Cooked-Worms).
 
 Can be given to [pigeons](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Variants) to tame/breed them.
