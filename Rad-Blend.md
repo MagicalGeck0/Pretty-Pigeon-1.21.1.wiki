@@ -9,6 +9,6 @@ The Rad Blend is the common ingredient in making Essences in the Radiation Chamb
 <img width="245" height="98" alt="endEs" src="https://github.com/user-attachments/assets/938d82b0-12e7-4d17-a882-0279285fd6e4" />
 
 ## Craft
-The Rad blend is a mix of powder-like 3 ingredients into one:
+The Rad blend is a mix of 3 powder-like 3 ingredients into one:
 
 <img width="116" height="85" alt="radblend" src="https://github.com/user-attachments/assets/e1578a19-5f1c-4b62-91e8-5b089b27810d" />
