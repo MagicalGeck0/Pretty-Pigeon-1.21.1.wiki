@@ -14,5 +14,5 @@
     - [Ender Essence](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Essences#variants)
 - [Variants](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Variants)
 - [Hats](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Hats)
-- [Mod Implementation](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Mod-Implementations)
+- [Mod Implementation](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Mod-Implementation)
 
