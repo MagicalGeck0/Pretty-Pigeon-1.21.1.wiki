@@ -2,7 +2,7 @@
 The pointer is a useful tool to change your pigeon's variant. 
 
 ## Uses
-with the pointer you can take another pigeon's genes by clicking them and then you can transfer it's variant onto your's.
+With the pointer you can take another pigeon's genes by clicking them and then you can transfer it's variant onto your's.
 Alternatively, you can load an essence from your offhand onto an empty pointer to make mutated variants.
 
 ## Craft
