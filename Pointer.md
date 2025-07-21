@@ -1,5 +1,5 @@
-# Pointer
-The pointer is a useful tool to change your pigeon. 
+# Pointer <img width="32" height="32" alt="pointer" src="https://github.com/user-attachments/assets/b4ed0690-f950-4d81-bfba-ec84c3d4936e" />
+The pointer is a useful tool to change your pigeon's variant. 
 
 ## Uses
 with the pointer you can take another pigeon's genes by clicking them and then you can transfer it's variant onto your's.
