@@ -1,4 +1,4 @@
-# Essences
+# Essences ![crimEs](https://github.com/user-attachments/assets/104a3960-ca92-4c74-b72c-c5e7dfce5cf0)
 Essences are items crafted in the radiation chamber, they are used to make mutated variants.
 ## variants
 Essences exists in 3 variants each based on a dimension:
