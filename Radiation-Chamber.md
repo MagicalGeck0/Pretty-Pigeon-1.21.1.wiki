@@ -1,4 +1,4 @@
-# Radiation Chamber
+# Radiation Chamber <img width="52" height="52" alt="chambericon" src="https://github.com/user-attachments/assets/f4ab0b7d-1ebd-4016-8981-b0a08cd07dca" />
 The Radiation Chamber is a crafting block used to repair [Pointers](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Pointer) and make [Essences](https://github.com/MagicalGeck0/Pretty-Pigeon-1.21.1/wiki/Essences)
 ## Uses
 <img width="245" height="100" alt="warpEs" src="https://github.com/user-attachments/assets/c4c87263-02e3-40b1-bddc-728c726f7e6f" />
