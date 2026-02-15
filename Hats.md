@@ -14,9 +14,6 @@ By shift clicking a pet pigeon with different item you can make them have cool h
 * The ram horns (by shift clicking a tamed pigeon with a goat horn)
 <img width="100" height="96" alt="ram" src="https://github.com/user-attachments/assets/e37ec97e-daf6-4911-97e5-e154c3a22a41" />
 
-***
-Some hats have different colors based on the pigeon's variant\
-<img width="100" height="96" alt="fez var" src="https://github.com/user-attachments/assets/b1275f17-b019-4be2-b815-d0f449edd472" />
 
 
 
