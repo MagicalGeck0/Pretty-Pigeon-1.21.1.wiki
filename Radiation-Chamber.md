@@ -5,8 +5,9 @@ The Radiation Chamber is a crafting block used to repair [Pointers](https://gith
 <img width="245" height="100" alt="crimEs" src="https://github.com/user-attachments/assets/ef449e37-2cce-4a0c-948b-da8191ed8952" />
 <img width="245" height="100" alt="endEs" src="https://github.com/user-attachments/assets/5c205b19-7801-4ace-9c0a-3f9cf76a3620" />
 <img width="245" height="100" alt="Capture d’écran 2026-02-15 172215" src="https://github.com/user-attachments/assets/40225c82-436c-4455-b902-3442dba478cd" />
-
+<img width="245" height="100" alt="Capture d’écran 2026-02-15 172347" src="https://github.com/user-attachments/assets/f0869e82-cab4-45f2-bef7-f852ad584e56" />
 
 ## Craft
 <img width="180" height="100" alt="chamber" src="https://github.com/user-attachments/assets/c98d0615-92d5-4cb4-98d9-1163cedfec4a" />
+
 
